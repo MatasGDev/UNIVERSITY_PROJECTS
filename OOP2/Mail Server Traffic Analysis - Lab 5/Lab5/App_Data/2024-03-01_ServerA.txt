@@ -1,0 +1,4 @@
+2024-03-01 ServerA
+08:15:00 alice@mail.com bob@mail.com 5000
+11:30:25 charlie@mail.com dave@mail.com 7500
+16:45:00 eve@mail.com frank@mail.com 3000

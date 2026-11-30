@@ -1,0 +1,5 @@
+2024-03-02 ServerC
+07:00:00 alice@mail.com ivan@mail.com 6000
+13:00:00 bob@mail.com carol@mail.com 9000
+13:30:00 bob@mail.com dave@mail.com 12000
+20:00:00 eve@mail.com frank@mail.com 3000

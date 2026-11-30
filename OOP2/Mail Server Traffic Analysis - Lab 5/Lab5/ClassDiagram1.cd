@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Lab5.Classes.InactiveStatus">
+    <Position X="4" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAACEAAAAAAAAAAAAAAABABABAAAAAAA=</HashCode>
+      <FileName>Classes\InactiveStatus.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab5.Classes.InOutUtils">
+    <Position X="2.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAgAAAAAAAAAAAAgAAAIAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Classes\InOutUtils.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab5.Classes.Mail">
+    <Position X="5.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQAgAAEAAAEAAAAAAAAAAAAAAAAAAAAAQA=</HashCode>
+      <FileName>Classes\Mail.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab5.Classes.Server">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAACEAAAAAAABAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\Server.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab5.Classes.ServerLog">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAkAAAAAAAAAAAAAAQAAAIAAgAAAAA=</HashCode>
+      <FileName>Classes\ServerLog.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab5.Classes.ServerRepository" BaseTypeListCollapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAQAAAAABBAAAAAAAAAAAAAAQAEAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\ServerRepository.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Lab5.Classes.TaskUtils">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAIAAAAAEAAAAAAAAEAgAAAAAIAAAADEAAAAAEAA=</HashCode>
+      <FileName>Classes\TaskUtils.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab5.WebForm1">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABggAAEMAAQAAQBQYQBaJgAAQQAYAAUAAAAAAYQAAA=</HashCode>
+      <FileName>Classes\WebFormLogic.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

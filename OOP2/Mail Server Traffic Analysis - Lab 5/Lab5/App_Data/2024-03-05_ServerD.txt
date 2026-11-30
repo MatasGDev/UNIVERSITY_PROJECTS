@@ -1,0 +1,4 @@
+2024-05-11 ServerD
+08:00:05 andrius@mail.lt tadas@mail.lt 5000
+08:30:00 rita@mail.lt tomas@mail.lt 15000
+10:15:20 andrius@mail.lt tadas@mail.lt 2000

@@ -1,0 +1,56 @@
+.layout {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+}
+
+.left {
+	width: 45%;
+}
+
+.right {
+	width: 55%;
+}
+
+.box {
+	border: 1px solid #ddd;
+	padding: 10px;
+	border-radius: 6px;
+	background-color: #fff;
+}
+
+.results-table {
+	width: 100%;
+	margin-bottom: 30px;
+}
+
+.results-table td {
+	padding: 5px 8px;
+	border: 1px solid ;
+	font-size: 13px;
+}
+
+.agency-row td {
+	background-color: #0C447C;
+	color: #fff;
+	font-weight: bold;
+	padding: 8px;
+}
+
+.col-header-row td {
+	background-color: #aaa;
+	font-weight: bold;
+	font-size: 12px;
+	border-bottom: 2px solid #aaa;
+}
+
+.section-subtitle {
+	display: block;
+	margin-top: 15px;
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+.main-title {
+	font-size: 25px;
+	font-family: Arial;
+}

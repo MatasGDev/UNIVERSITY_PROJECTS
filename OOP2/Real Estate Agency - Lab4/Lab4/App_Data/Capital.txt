@@ -1,0 +1,6 @@
+Capital
+Laisvės al. 36, Kaunas
++370 37 422 222
+Butas;Kaunas;Eiguliai;Partizanų g.;44;Mūrinis;2008;62;2;2
+Butas;Kaunas;Šilainiai;Taikos pr.;8;Blokinis;2015;110;3;7
+Namas;Klaipėda;Debrecenas;Taikos pr.;1;Medinis;2010;210;5;Oras-Oras

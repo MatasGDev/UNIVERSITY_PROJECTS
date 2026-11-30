@@ -1,0 +1,7 @@
+Ober-Haus
+Gedimino pr. 20, Vilnius
++370 5 212 9990
+Butas;Vilnius;Antakalnis;Antakalnio g.;5;Mūrinis;2001;95;4;4
+Butas;Vilnius;Žirmūnai;Žirmūnų g.;12;Blokinis;2010;55;2;3
+Namas;Vilnius;Verkiai;Verkių g.;3;Mūrinis;2005;250;6;Dujinis
+Namas;Vilnius;Verkiai;Tauro g.;8;Medinis;2000;180;5;Centrinis

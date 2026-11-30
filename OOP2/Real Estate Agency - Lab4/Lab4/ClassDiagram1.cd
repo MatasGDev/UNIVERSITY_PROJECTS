@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Lab4.Classes.AgenciesContainer" BaseTypeListCollapsed="true">
+    <Position X="6.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACIAAAEAAAAAAAAAgAAAAAAAAACAAQAQAAAAQAAAAQA=</HashCode>
+      <FileName>Classes\AgenciesContainer.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Lab4.Classes.Agency">
+    <Position X="6.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAACAAAEAAAAQAAAAAAAAAACAAAAAAACAAA=</HashCode>
+      <FileName>Classes\Agency.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab4.Classes.Flat">
+    <Position X="4.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAwEgAAAAAAAAAAQAIAAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\Flat.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Lab4.Classes.House">
+    <Position X="0.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAAAAAQEgAAAAAAAAAAQAIAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Classes\House.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Lab4.Classes.InOutUtils">
+    <Position X="8.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAACAAAAAAAABABAAAAAAAAAAAAEAAgAAAAAAAAAAAA=</HashCode>
+      <FileName>Classes\InOutUtils.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab4.Classes.RealEstate">
+    <Position X="2.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAUABAAAAIAQMAAAAAAAAAEAQAAAAAYIAAQAAAAA=</HashCode>
+      <FileName>Classes\RealEstate.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Lab4.Classes.TaskUtils">
+    <Position X="8.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAABAABAAAQAAAAAAAAAAAAAAABAAEAIAAAAAAAAAA=</HashCode>
+      <FileName>Classes\TaskUtils.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Lab4.WebForm1">
+    <Position X="10" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AoAKEIEiMAAggKAIIAkAIBEAIAAAUAQBAAAAAEIABAA=</HashCode>
+      <FileName>Classes\WebFormLogic.asxp.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="Lab4.Classes.IPrintable">
+    <Position X="4.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Classes\IPrintable.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

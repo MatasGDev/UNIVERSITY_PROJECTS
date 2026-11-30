@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|c:\\users\\matas\\desktop\\ktu\\university_projects\\oop2\\real estate agency - lab4\\lab4\\classes\\webformlogic.asxp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\webformlogic.asxp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\taskutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\taskutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\house.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\styles\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\styles\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\inoututils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\inoututils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\flat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\flat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\agency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\agency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\agenciescontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\agenciescontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classes\\realestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classes\\realestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\lab4\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6FEB56A7-F58D-4ED0-9789-BA79F0B1619B}|Lab4\\Lab4.csproj|solutionrelative:lab4\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\IPrintable.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\IPrintable.cs",
+              "RelativeToolTip": "Lab4\\Classes\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:38:17.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InOutUtils.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\InOutUtils.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\InOutUtils.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\InOutUtils.cs",
+              "RelativeToolTip": "Lab4\\Classes\\InOutUtils.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAQwM0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T11:16:58.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskUtils.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\TaskUtils.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\TaskUtils.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\TaskUtils.cs",
+              "RelativeToolTip": "Lab4\\Classes\\TaskUtils.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAuwKkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T14:24:30.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Flat.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\Flat.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\Flat.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\Flat.cs",
+              "RelativeToolTip": "Lab4\\Classes\\Flat.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T10:56:16.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "House.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\House.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\House.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\House.cs",
+              "RelativeToolTip": "Lab4\\Classes\\House.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T10:56:40.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Agency.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\Agency.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\Agency.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\Agency.cs",
+              "RelativeToolTip": "Lab4\\Classes\\Agency.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T11:13:20.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebFormLogic.asxp.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\WebFormLogic.asxp.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\WebFormLogic.asxp.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\WebFormLogic.asxp.cs",
+              "RelativeToolTip": "Lab4\\Classes\\WebFormLogic.asxp.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwDoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:49:18.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "Lab4\\WebForm1.aspx.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\WebForm1.aspx.cs",
+              "RelativeToolTip": "Lab4\\WebForm1.aspx.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T12:43:18.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "Lab4\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\WebForm1.aspx",
+              "RelativeToolTip": "Lab4\\WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-05T18:46:51.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Styles.css",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Styles\\Styles.css",
+              "RelativeDocumentMoniker": "Lab4\\Styles\\Styles.css",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Styles\\Styles.css",
+              "RelativeToolTip": "Lab4\\Styles\\Styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-06T16:09:06.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AgenciesContainer.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\AgenciesContainer.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\AgenciesContainer.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\AgenciesContainer.cs",
+              "RelativeToolTip": "Lab4\\Classes\\AgenciesContainer.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T13:47:37.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RealEstate.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\RealEstate.cs",
+              "RelativeDocumentMoniker": "Lab4\\Classes\\RealEstate.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Classes\\RealEstate.cs",
+              "RelativeToolTip": "Lab4\\Classes\\RealEstate.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T10:54:29.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "Lab4\\ClassDiagram1.cd",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\ClassDiagram1.cd",
+              "RelativeToolTip": "Lab4\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-05-07T07:52:24.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Web.config",
+              "RelativeDocumentMoniker": "Lab4\\Web.config",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\UNIVERSITY_PROJECTS\\OOP2\\Real Estate Agency - Lab4\\Lab4\\Web.config",
+              "RelativeToolTip": "Lab4\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-04T07:20:22.737Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

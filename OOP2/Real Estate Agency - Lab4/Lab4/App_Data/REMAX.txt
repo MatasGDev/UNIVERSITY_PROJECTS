@@ -1,0 +1,6 @@
+RE/MAX
+Konstitucijos pr. 7, Vilnius
++370 5 252 6000
+Butas;Vilnius;Antakalnis;Antakalnio g.;5;Mūrinis;2001;95;4;4
+Butas;Kaunas;Šilainiai;Taikos pr.;8;Blokinis;2015;110;3;7
+Namas;Kaunas;Žaliakalnis;Laisvės al.;22;Mūrinis;1998;220;5;Centrinis

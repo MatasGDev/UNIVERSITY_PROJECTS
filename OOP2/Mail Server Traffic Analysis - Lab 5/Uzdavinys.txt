@@ -1,0 +1,11 @@
+U5_18. Laiškai. Kataloge registruojama elektroninio pašto perdavimo į kitus serverius informacija.
+Atskiruose failuose saugoma laiškų, kiekvieną dieną persiunčiamų į tam tikrą serverį (turi vardą), informacija.
+Failo pirmoje eilutėje yra dienos data ir serverio į kurį perduoti laiškai, vardas. Kitose eilutėse yra persiųstų
+laiškų informacija: laikas, siuntėjo adresas, gavėjo adresas, laiško dydis baitais. Taip pat viename faile yra
+serverių sąsajos su internetu greitis: serverio vardas ir greitis (baitais/s). Sudaryti sąrašus serverių, į kuriuos
+nebuvo perduota nei vieno baito, kurios nors valandos bėgyje. Turėdami perdavimo pradžios laiką, jūs galite
+suskaičiuoti kada perdavimas buvo baigtas. Jeigu perdavimas baigtas kitoje valandoje, tai joje taip pat buvo
+perduota informacija. Sąraše: serveris, diena ir valandos (surasti visas), kuriomis jis neperdavė nei vieno baito.
+Rūšiuoti pagal serverį ir dieną. Surasti siuntėją, kuris nurodytą dieną (įvedama arba pasirenkama iš iškrentančio
+sąrašo) išsiuntė mažiausiai laiškų. Atspausdinti surastą laiškų kiekį ir siuntėją. Jei keli siuntėjai išsiuntė
+mažiausiai laiškų, atspausdinti visus.

@@ -1,0 +1,3 @@
+2024-03-01 ServerB
+09:00:00 frank@mail.com grace@mail.com 80000
+09:45:00 alice@mail.com henry@mail.com 16000

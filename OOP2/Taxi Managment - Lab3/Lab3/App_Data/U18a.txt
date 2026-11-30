@@ -1,0 +1,10 @@
+﻿Jonas;Petraitis;ABC123
+Mantas;Kazlauskas;DEF456
+Tomas;Jankauskas;GHI789
+Lukas;Žukauskas;JKL321
+Andrius;Paulauskas;MNO654
+Darius;Stankevičius;PQR987
+Paulius;Vaitkus;STU111
+Karolis;Rimkus;VWX222
+Mindaugas;Urbonas;YZA333
+Rokas;Balčiūnas;BCD444

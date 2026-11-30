@@ -1,0 +1,4 @@
+2024-03-03 ServerA
+10:05:30 kevin@mail.com laura@mail.com 8500
+13:55:00 mallory@mail.com nathan@mail.com 16000
+19:10:15 oscar@mail.com peggy@mail.com 2000
