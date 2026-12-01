@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|c:\\users\\matas\\desktop\\ktu\\op\\op1\\l2\\l2.u2-10\\l2.u2-10\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|solutionrelative:store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store2.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|solutionrelative:Store2.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|solutionrelative:Store1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\InOutUtils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|solutionrelative:InOutUtils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Fridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E17331-3B6C-471C-9BBC-7F268ABDC464}|L2.U2-10.csproj|solutionrelative:Fridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Store.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store.cs",
+              "RelativeDocumentMoniker": "Store.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store.cs",
+              "RelativeToolTip": "Store.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAcwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:37:05.461Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Store2.txt",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store2.txt",
+              "RelativeDocumentMoniker": "Store2.txt",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store2.txt",
+              "RelativeToolTip": "Store2.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-29T15:07:54.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Store1.txt",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store1.txt",
+              "RelativeDocumentMoniker": "Store1.txt",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Store1.txt",
+              "RelativeToolTip": "Store1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-15T10:59:25.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InOutUtils.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\InOutUtils.cs",
+              "RelativeDocumentMoniker": "InOutUtils.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\InOutUtils.cs",
+              "RelativeToolTip": "InOutUtils.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAAAHcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T18:01:01.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAvwCsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:23:47.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Fridge.cs",
+              "DocumentMoniker": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Fridge.cs",
+              "RelativeDocumentMoniker": "Fridge.cs",
+              "ToolTip": "C:\\Users\\matas\\Desktop\\KTU\\OP\\OP1\\L2\\L2.U2-10\\L2.U2-10\\Fridge.cs",
+              "RelativeToolTip": "Fridge.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAiwDIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:24:14.18Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
